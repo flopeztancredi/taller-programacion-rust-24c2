@@ -1,0 +1,14 @@
+pub mod alter;
+pub mod cdelete;
+pub mod cinsert;
+pub mod consistency;
+pub mod create;
+pub mod cselect;
+pub mod cupdate;
+pub mod delete;
+pub mod drop;
+pub mod insert;
+pub mod process;
+pub mod select;
+pub mod update;
+pub mod use_keyspace;

@@ -1,0 +1,10 @@
+[workspace]
+
+members = [
+    "native-protocol",
+    "flight-app",
+    "flight-sim",
+    "node", 
+    "aviation"
+]
+resolver = "2"

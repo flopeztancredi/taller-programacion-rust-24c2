@@ -1,0 +1,9 @@
+{
+    "node_address": "127.0.0.1:8082",
+    "client_address": "127.0.0.1:8083",
+    "seeds": [
+        "127.0.0.1:8080",
+        "127.0.0.1:8082"
+    ],
+    "data_file_directory" : "./data"
+}

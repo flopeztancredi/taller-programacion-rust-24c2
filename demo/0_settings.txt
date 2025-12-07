@@ -1,0 +1,5 @@
+DROP KEYSPACE IF EXISTS airlines;
+CREATE KEYSPACE airlines WITH replication = {'class': 'SimpleStrategy', 'replication_factor': '3'};
+USE airlines;
+CREATE TABLE vuelo ( aeropuerto varchar, dia date, hora varchar, hora_2 varchar, codigo_aerolinea varchar, numero_vuelo int, tipo varchar, aeropuerto_2 varchar, velocidad double, latitud double, longitud double, combustible double, estado varchar, PRIMARY KEY ((aeropuerto, dia), hora, codigo_aerolinea, numero_vuelo))
+CREATE TABLE aeropuerto ( continente varchar, iata varchar, nombre varchar, latitud double, longitud double, PRIMARY KEY (continente, iata))

@@ -1,0 +1,15 @@
+[package]
+name = "flight-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29.1"
+chrono = "0.4.38"
+egui = "0.29.1"
+egui_extras = { version = "0.29.1", features = ["chrono"] }
+walkers = "0.25.0"
+native-protocol = { path = "../native-protocol" }
+aviation = { path = "../aviation" }
+rustls = "0.23.19"
+rustls-pemfile = "2.2.0"

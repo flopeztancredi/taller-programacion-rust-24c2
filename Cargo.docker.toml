@@ -1,0 +1,7 @@
+[workspace]
+
+members = [
+    "native-protocol",
+    "node",
+]
+resolver = "2"

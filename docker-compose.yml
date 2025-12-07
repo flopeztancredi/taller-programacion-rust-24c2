@@ -1,0 +1,78 @@
+x-node-template: &node-template
+  build:
+    context: .
+    dockerfile: node/Dockerfile
+  network_mode: "host"
+
+services:
+  node1:
+    <<: *node-template
+    container_name: node1
+    volumes:
+      - ./node/config/node1.json:/node/config/node1.json
+      - ./data/node1:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node1.json" ]
+
+  node2:
+    <<: *node-template
+    container_name: node2
+    volumes:
+      - ./node/config/node2.json:/node/config/node2.json  
+      - ./data/node2:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node2.json" ]
+
+  node3:
+    <<: *node-template
+    container_name: node3
+    volumes:
+      - ./node/config/node3.json:/node/config/node3.json
+      - ./data/node3:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node3.json" ]
+
+  node4:
+    <<: *node-template
+    container_name: node4
+    volumes:
+      - ./node/config/node4.json:/node/config/node4.json
+      - ./data/node4:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node4.json" ]
+
+  node5:
+    <<: *node-template
+    container_name: node5
+    volumes:
+      - ./node/config/node5.json:/node/config/node5.json
+      - ./data/node5:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node5.json" ]
+
+  node6:
+    <<: *node-template
+    container_name: node6
+    volumes:
+      - ./node/config/node6.json:/node/config/node6.json
+      - ./data/node6:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node6.json" ]
+
+  node7:
+    <<: *node-template
+    container_name: node7
+    volumes:
+      - ./node/config/node7.json:/node/config/node7.json
+      - ./data/node7:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node7.json" ]
+
+  node8:
+    <<: *node-template
+    container_name: node8
+    volumes:
+      - ./node/config/node8.json:/node/config/node8.json
+      - ./data/node8:/node/data
+      - ./credentials:/node/credentials
+    command: [ "./node", "./config/node8.json" ]
